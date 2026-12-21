@@ -1,5 +1,5 @@
 {
-  "list" : "2026/244",
+  "list" : "2026/245",
   "prices" : {
     "b7" : 2.11,
     "e10" : 1.77,
@@ -12,5 +12,5 @@
   },
   "source" : "https://economie.fgov.be/sites/default/files/Files/Energy/prices/Tarifs-officiels-produits-petroliers.pdf",
   "unit" : "EUR/L, prix maximum officiel",
-  "validFrom" : "2026-12-19"
+  "validFrom" : "2026-12-22"
 }
