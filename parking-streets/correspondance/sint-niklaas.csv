@@ -1,0 +1,129 @@
+# Saint-Nicolas — Retributie op het parkeren (versie 16-12-2025), bijlagen 1, 2 en 5
+# Source : https://parkeren.be/uploads/files/Steden-Gemeenten/Sint-Niklaas/20251216-RR-Sint-Niklaas.pdf (règlement du 2025-12-16)
+# Généré le 2026-12-21 : 91 associées, 33 ambiguës, 1 introuvables
+rue_reglement;regime;statut;rue_osm;troncons_osm;remarque
+Boonhemstraat;Zone jaune — places (4 h max);associée;Boonhemstraat;1;
+Hendrik Heymanplein (deel tussen de Castrodreef en Mgr. Stillemansstraat);Zone jaune — places (4 h max);ambiguë;Hendrik Heymanplein;2;tronçon ou numéros seulement : deel tussen de Castrodreef en Mgr. Stillemansstraat
+Kokkelbeekplein;Zone jaune — places (4 h max);associée;Kokkelbeekplein;1;
+Kroonmolenplein;Zone jaune — places (4 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Schouwburgplein;Zone jaune — places (4 h max);associée;Schouwburgplein;1;
+Zwijgershoek;Zone jaune — places (4 h max);associée;Zwijgershoek;2;
+Ankerstraat;Zone rouge — stationnement en rue (2 h max);associée;Ankerstraat;2;
+Antwerpse Steenweg;Zone rouge — stationnement en rue (2 h max);associée;Antwerpse Steenweg;6;
+August Nobelsstraat (deel tussen Kokkelbeekplein en Parklaan);Zone rouge — stationnement en rue (2 h max);ambiguë;August Nobelsstraat;1;tronçon ou numéros seulement : deel tussen Kokkelbeekplein en Parklaan
+Broodstraat (exclusief parking Broodstraat);Zone rouge — stationnement en rue (2 h max);associée;Broodstraat;2;exclusief parking Broodstraat
+Brugsken (deel tussen Moerlandstraat en Magnolialaan);Zone rouge — stationnement en rue (2 h max);ambiguë;Brugsken;3;tronçon ou numéros seulement : deel tussen Moerlandstraat en Magnolialaan
+Casinostraat (de Castrodreef);Zone rouge — stationnement en rue (2 h max);ambiguë;Casinostraat;3;tronçon ou numéros seulement : de Castrodreef
+Dr. Verdurmenstraat;Zone rouge — stationnement en rue (2 h max);associée;Dokter Verdurmenstraat;1;
+Driekoningenstraat (deel tusen Spoorweglaan en Bremstraat);Zone rouge — stationnement en rue (2 h max);ambiguë;Driekoningenstraat;11;tronçon ou numéros seulement : deel tusen Spoorweglaan en Bremstraat
+Grote Peperstraat;Zone rouge — stationnement en rue (2 h max);associée;Grote Peperstraat;2;
+Hemelaerstraat;Zone rouge — stationnement en rue (2 h max);associée;Hemelaerstraat;1;
+Hendrik Heymanplein (deel tussen de Castrodreef en Hoveniersstraat);Zone rouge — stationnement en rue (2 h max);ambiguë;Hendrik Heymanplein;2;tronçon ou numéros seulement : deel tussen de Castrodreef en Hoveniersstraat
+Hofstraat;Zone rouge — stationnement en rue (2 h max);associée;Hofstraat;10;
+Hospitaalstraat;Zone rouge — stationnement en rue (2 h max);associée;Hospitaalstraat;3;
+Houtbriel;Zone rouge — stationnement en rue (2 h max);associée;Houtbriel;4;
+Hoveniersstraat (deel tussen Nieuwstraat en Baron Dhanisstraat);Zone rouge — stationnement en rue (2 h max);ambiguë;Hoveniersstraat;2;tronçon ou numéros seulement : deel tussen Nieuwstraat en Baron Dhanisstraat
+Kalkstraat;Zone rouge — stationnement en rue (2 h max);associée;Kalkstraat;4;
+Kleine Peperstraat;Zone rouge — stationnement en rue (2 h max);associée;Kleine Peperstraat;1;
+Klein-Hulststraat;Zone rouge — stationnement en rue (2 h max);associée;Klein-Hulststraat;2;
+Knaptandstraat (deel tussen Kongostraat en Moerlandstraat);Zone rouge — stationnement en rue (2 h max);ambiguë;Knaptandstraat;5;tronçon ou numéros seulement : deel tussen Kongostraat en Moerlandstraat
+Kokkelbeekstraat;Zone rouge — stationnement en rue (2 h max);associée;Kokkelbeekstraat;3;
+Kroonmolenstraat;Zone rouge — stationnement en rue (2 h max);associée;Kroonmolenstraat;4;
+Lodewijk De Meesterstraat;Zone rouge — stationnement en rue (2 h max);associée;Lodewijk De Meesterstraat;1;
+Mercatorstraat;Zone rouge — stationnement en rue (2 h max);associée;Mercatorstraat;5;
+Moerlandstraat (deel tussen Parklaan en Brugsken);Zone rouge — stationnement en rue (2 h max);ambiguë;Moerlandstraat;8;tronçon ou numéros seulement : deel tussen Parklaan en Brugsken
+Nieuwstraat (deel tussen de Castrodreef en Hoveniersstraat);Zone rouge — stationnement en rue (2 h max);ambiguë;Nieuwstraat;3;tronçon ou numéros seulement : deel tussen de Castrodreef en Hoveniersstraat
+Noordlaan (deel tussen Driekoningenstraat en kruispunt met bustunnel);Zone rouge — stationnement en rue (2 h max);ambiguë;Noordlaan;11;tronçon ou numéros seulement : deel tussen Driekoningenstraat en kruispunt met bustunnel
+Onze-Lieve-Vrouwplein;Zone rouge — stationnement en rue (2 h max);associée;Onze-Lieve-Vrouwplein;14;
+Onze-LieveVrouwstraat;Zone rouge — stationnement en rue (2 h max);associée;Onze-Lieve-Vrouwstraat;3;
+Papenakkerstraat;Zone rouge — stationnement en rue (2 h max);associée;Papenakkerstraat;1;
+Parklaan (deel tussen Grote Markt en Moerlandstraat);Zone rouge — stationnement en rue (2 h max);ambiguë;Parklaan;42;tronçon ou numéros seulement : deel tussen Grote Markt en Moerlandstraat
+Parkstraat;Zone rouge — stationnement en rue (2 h max);associée;Parkstraat;2;
+Plezantstraat (deel tussen Onze-Lieve-Vrouwplein en Guido Gezellelaan);Zone rouge — stationnement en rue (2 h max);ambiguë;Plezantstraat;19;tronçon ou numéros seulement : deel tussen Onze-Lieve-Vrouwplein en Guido Gezellelaan
+Prins Albertstraat;Zone rouge — stationnement en rue (2 h max);associée;Prins Albertstraat;1;
+Raapstraat (deel tussen Breedstraat en Singel R42);Zone rouge — stationnement en rue (2 h max);ambiguë;Raapstraat;3;tronçon ou numéros seulement : deel tussen Breedstraat en Singel R42
+Regentieplein;Zone rouge — stationnement en rue (2 h max);associée;Regentieplein;2;
+Regentiestraat;Zone rouge — stationnement en rue (2 h max);associée;Regentiestraat;2;
+Richard Van Britsomstraat;Zone rouge — stationnement en rue (2 h max);associée;Richard van Britsomstraat;1;
+Sint-Vincentiusstraat;Zone rouge — stationnement en rue (2 h max);associée;Sint-Vincentiusstraat;1;
+Spoorweglaan (met uitzondering van centrumparking Spoorweglaan);Zone rouge — stationnement en rue (2 h max);associée;Spoorweglaan;17;met uitzondering van centrumparking Spoorweglaan
+Truweelstraat (deel tussen Regentiestraat en Mercatorstraat);Zone rouge — stationnement en rue (2 h max);ambiguë;Truweelstraat;3;tronçon ou numéros seulement : deel tussen Regentiestraat en Mercatorstraat
+Vermorgenstraat;Zone rouge — stationnement en rue (2 h max);associée;Vermorgenstraat;2;
+Walburgstraat;Zone rouge — stationnement en rue (2 h max);associée;Walburgstraat;3;
+Zamanstraat;Zone rouge — stationnement en rue (2 h max);associée;Zamanstraat;2;
+Zeildoekstraat;Zone rouge — stationnement en rue (2 h max);associée;Zeildoekstraat;1;
+Aerschotstraat;Zone bleue (disque);associée;Aerschotstraat;1;
+August De Boeckstraat;Zone bleue (disque);associée;August De Boeckstraat;1;
+August Nobelsstraat (deel tussen Kokkelbeekplein en Moerlandstraat);Zone bleue (disque);ambiguë;August Nobelsstraat;1;tronçon ou numéros seulement : deel tussen Kokkelbeekplein en Moerlandstraat
+August Vermeylenstraat;Zone bleue (disque);associée;August Vermeylenstraat;1;
+Azalealaan;Zone bleue (disque);associée;Azalealaan;7;
+Baron Dhanisstraat;Zone bleue (disque);associée;Baron Dhanisstraat;1;
+Beekstraat;Zone bleue (disque);associée;Beekstraat;1;
+Blokmakerstraat;Zone bleue (disque);associée;Blokmakerstraat;1;
+Bokkenhof;Zone bleue (disque);associée;Bokkenhof;1;
+Breedstraat (deel tussen Antwerpse Steenweg en Magnolialaan);Zone bleue (disque);ambiguë;Breedstraat;6;tronçon ou numéros seulement : deel tussen Antwerpse Steenweg en Magnolialaan
+Bremstraat (deel tussen Driekoningenstraat en Lavendelstraat + parking gelegen naast de rijbaan van de Bremstraat, inrit naast huisnummer 14);Zone bleue (disque);ambiguë;Bremstraat;3;tronçon ou numéros seulement : deel tussen Driekoningenstraat en Lavendelstraat + parking gelegen naast de rijbaan van de Bremstraat, inrit naast huisnummer 14
+Broedersstraat;Zone bleue (disque);associée;Broedersstraat;2;
+Broodstraat (parking);Zone bleue (disque);associée;Broodstraat;2;parking
+Brouwershof;Zone bleue (disque);associée;Brouwershof;1;
+Brugsken (tussen Magnolialaan en N70);Zone bleue (disque);ambiguë;Brugsken;3;tronçon ou numéros seulement : tussen Magnolialaan en N70
+Clement Heirmanstraat;Zone bleue (disque);associée;Clement Heirmanstraat;1;
+Collegestraat;Zone bleue (disque);associée;Collegestraat;1;
+Dalstraat;Zone bleue (disque);associée;Dalstraat;2;
+De Gravestraat;Zone bleue (disque);associée;De Gravestraat;1;
+Dr. Van Raemdonckstraat;Zone bleue (disque);associée;Dokter Van Raemdonckstraat;2;
+Edmond Meertstraat;Zone bleue (disque);associée;Edmond Meertstraat;1;
+Gasmeterstraat;Zone bleue (disque);associée;Gasmeterstraat;3;
+Goudenregenlaan (deel tussen Hogenakkerstraat en Azalealaan);Zone bleue (disque);ambiguë;Goudenregenlaan;9;tronçon ou numéros seulement : deel tussen Hogenakkerstraat en Azalealaan
+Guido Gezellelaan (deel tussen Plezantstraat en Hugo Verrieststraat);Zone bleue (disque);ambiguë;Guido Gezellelaan;6;tronçon ou numéros seulement : deel tussen Plezantstraat en Hugo Verrieststraat
+Hazewindstraat;Zone bleue (disque);associée;Hazewindstraat;3;
+Herdersstraat;Zone bleue (disque);associée;Herdersstraat;1;
+Hogenakkerstraat;Zone bleue (disque);ambiguë;Hogenakkerstraat;3;2 rues de ce nom à des endroits différents de la commune
+Hoveniersstraat (deel tussen Baron Dhanisstraat en Pastoor De Meerleerstraat);Zone bleue (disque);ambiguë;Hoveniersstraat;2;tronçon ou numéros seulement : deel tussen Baron Dhanisstraat en Pastoor De Meerleerstraat
+Jan Frans Willemsstraat;Zone bleue (disque);associée;Jan Frans Willemsstraat;2;
+Jan-Baptist Davidstraat;Zone bleue (disque);associée;Jan-Baptist Davidstraat;1;
+Joseph Lonckestraat;Zone bleue (disque);associée;Joseph Lonckestraat;2;
+Kasteelstraat;Zone bleue (disque);associée;Kasteelstraat;3;
+Klaprozenstraat (deel tussen Hogenakkerstraat en Azalealaan);Zone bleue (disque);ambiguë;Klaprozenstraat;2;tronçon ou numéros seulement : deel tussen Hogenakkerstraat en Azalealaan
+Klokkendreef;Zone bleue (disque);associée;Klokkendreef;2;
+Knaptandstraat (deel tussen Moerlandstraat en Schoolstraat);Zone bleue (disque);ambiguë;Knaptandstraat;5;tronçon ou numéros seulement : deel tussen Moerlandstraat en Schoolstraat
+Koningin Elisabethlaan;Zone bleue (disque);associée;Koningin Elisabethlaan;2;
+Koningin Elisabethplein;Zone bleue (disque);associée;Koningin Elisabethplein;1;
+Kongostraat;Zone bleue (disque);associée;Kongostraat;1;
+Lamstraat;Zone bleue (disque);associée;Lamstraat;8;
+Landbouwersstraat;Zone bleue (disque);associée;Landbouwersstraat;1;
+Oosterlaan;Zone bleue (disque);associée;Oosterlaan;9;
+Lindenstraat;Zone bleue (disque);associée;Lindenstraat;2;
+Mgr. Stillemansstraat;Zone bleue (disque);associée;Monseigneur Stillemansstraat;2;
+Minderbroedersstraat;Zone bleue (disque);associée;Minderbroedersstraat;1;
+Moerlandstraat (deel tussen Knaptandstraat en Parklaan);Zone bleue (disque);ambiguë;Moerlandstraat;8;tronçon ou numéros seulement : deel tussen Knaptandstraat en Parklaan
+Nieuwstraat (deel tussen Hazewindstraat en Hoveniersstraat);Zone bleue (disque);ambiguë;Nieuwstraat;3;tronçon ou numéros seulement : deel tussen Hazewindstraat en Hoveniersstraat
+Nijverheidsstraat;Zone bleue (disque);associée;Nijverheidsstraat;4;
+Oude Molenstraat (parking Noordlaan-Driekoningenstraat parking sporthal Witte Molen);Zone bleue (disque);ambiguë;Oude Molenstraat;2;tronçon ou numéros seulement : parking Noordlaan-Driekoningenstraat parking sporthal Witte Molen
+Pastoor De Meerleerstraat;Zone bleue (disque);associée;Pastoor De Meerleerstraat;1;
+Pater Segersstraat (ter hoogte van hoppinpunt);Zone bleue (disque);ambiguë;Pater Segersstraat;2;tronçon ou numéros seulement : ter hoogte van hoppinpunt
+Peter Benoitpark;Zone bleue (disque);associée;Peter Benoitpark;2;
+Peter Benoitstraat;Zone bleue (disque);associée;Peter Benoitstraat;1;
+Plezanstraat (tussen Spoorweglaan en Paddeschootdreef);Zone bleue (disque);ambiguë;;0;nom proche dans OSM : « Plezantstraat » — à vérifier
+Polderstraat;Zone bleue (disque);associée;Polderstraat;1;
+Prins Karelstraat;Zone bleue (disque);associée;Prins Karelstraat;1;
+Prins Leopoldplein;Zone bleue (disque);associée;Prins Leopoldplein;4;
+Prinses Marie-Joséstraat;Zone bleue (disque);associée;Prinses Marie-Joséstraat;1;
+Rolliersstraat;Zone bleue (disque);associée;Rolliersstraat;1;
+Schoolstraat;Zone bleue (disque);associée;Schoolstraat;3;
+Sint-Jansstraat;Zone bleue (disque);associée;Sint-Jansstraat;1;
+Spinnerijstraat;Zone bleue (disque);associée;Spinnerijstraat;1;
+Tabakstraat;Zone bleue (disque);associée;Tabakstraat;1;
+Tereken (deel tussen Schoolstraat en N70);Zone bleue (disque);ambiguë;Tereken;5;tronçon ou numéros seulement : deel tussen Schoolstraat en N70
+Truweelstraat (deel tussen Mercatorstraat en Koningin Elisabethlaan);Zone bleue (disque);ambiguë;Truweelstraat;3;tronçon ou numéros seulement : deel tussen Mercatorstraat en Koningin Elisabethlaan
+Twijnderijstraat;Zone bleue (disque);associée;Twijnderijstraat;2;
+Van Durmestraat;Zone bleue (disque);associée;Van Durmestraat;1;
+Van Havermaetstraat;Zone bleue (disque);associée;Van Havermaetstraat;2;
+Van Naemenstraat;Zone bleue (disque);associée;Van Naemenstraat;1;
+Veldstraat;Zone bleue (disque);associée;Veldstraat;1;
+Verbindingsstraat;Zone bleue (disque);associée;Verbindingsstraat;1;
+Ververijstraat;Zone bleue (disque);associée;Ververijstraat;3;
+Vijfstraten (deel tussen Oosterlaan en Oude Molenstraat);Zone bleue (disque);ambiguë;Vijfstraten;8;tronçon ou numéros seulement : deel tussen Oosterlaan en Oude Molenstraat
+Watertorenstraat;Zone bleue (disque);associée;Watertorenstraat;1;
+Westerplein (met uitzondering van centrumparking Westerplein);Zone bleue (disque);associée;Westerplein;5;met uitzondering van centrumparking Westerplein
+Westerstraat;Zone bleue (disque);associée;Westerstraat;3;

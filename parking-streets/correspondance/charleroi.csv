@@ -1,0 +1,278 @@
+# Charleroi — Plan de stationnement — liste des rues par zone (annexes du règlement complémentaire) et règlement-redevance 2025-2031 (Conseil communal du 23 juin 2025)
+# Source : https://parkingmalin.be/pdf/toutes-les-rues.pdf (règlement du 2025-06-23)
+# Généré le 2026-12-21 : 171 associées, 85 ambiguës, 18 introuvables
+rue_reglement;regime;statut;rue_osm;troncons_osm;remarque
+Avenue des Alliés;Zone rouge (2 h max);associée;Avenue des Alliés;7;
+Avenue Jules Henin;Zone rouge (2 h max);associée;Avenue Jules Henin;4;
+Avenue de Waterloo;Zone rouge (2 h max);associée;Avenue de Waterloo;5;
+Boulevard Audent;Zone rouge (2 h max);associée;Boulevard Audent;8;
+Boulevard Jacques Bertrand;Zone rouge (2 h max);ambiguë;Boulevard Jacques Bertrand;6;2 rues de ce nom à des endroits différents de la commune
+Boulevard Janson (entre l'Avenue de Waterloo et le Boulevard Solvay n° 2-36 / 1-29);Zone rouge (2 h max);ambiguë;;0;nom proche dans OSM : « Boulevard Paul Janson » — à vérifier
+Boulevard Tirou;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Boulevard Yser;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Petite Rue;Zone rouge (2 h max);associée;Petite Rue;1;
+Place des Tramways;Zone rouge (2 h max);associée;Place des Tramways;6;
+Place du Bourdon;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Place Jean Monnet;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Place François Rucloux;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Place Saint-Fiacre;Zone rouge (2 h max);associée;Place Saint-Fiacre;2;
+Place Verte;Zone rouge (2 h max);associée;Place Verte;1;
+Pont Olof Palme;Zone rouge (2 h max);associée;Pont Olof Palme;3;
+Quai Arthur Rimbaud;Zone rouge (2 h max);ambiguë;Quai Arthur Rimbaud;4;2 rues de ce nom à des endroits différents de la commune
+Quai de la Gare du Sud;Zone rouge (2 h max);ambiguë;Quai de la Gare du Sud;6;2 rues de ce nom à des endroits différents de la commune
+Quai de la Prison;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Quai Paul Verlaine (entre la rue Olof Palme et la Rue Jean Monnet);Zone rouge (2 h max);ambiguë;Quai Paul Verlaine;9;tronçon ou numéros seulement : entre la rue Olof Palme et la Rue Jean Monnet
+Rue Adolphe Biarent;Zone rouge (2 h max);associée;Rue Adolphe Biarent;2;
+Rue Arthur Regniers;Zone rouge (2 h max);associée;Rue Arthur Regniers;1;
+Rue Basslé;Zone rouge (2 h max);associée;Rue Basslé;1;
+Rue Charles Dupret;Zone rouge (2 h max);associée;Rue Charles Dupret;1;
+Rue Dagnelies;Zone rouge (2 h max);associée;Rue Dagnelies;2;
+Rue de Charleville;Zone rouge (2 h max);associée;Rue de Charleville;6;
+Rue de France;Zone rouge (2 h max);associée;Rue de France;6;
+Rue de Castel Rodrigo;Zone rouge (2 h max);associée;Rue de Castel Rodrigo;1;
+Rue de la Fenderie;Zone rouge (2 h max);associée;Rue de la Fenderie;2;
+Rue Desandrouin;Zone rouge (2 h max);associée;Rue Desandrouin;1;
+Rue du Bief du Moulin (le tronçon entre les Rues de Marchienne et du Bief du Moulin le tronçon entre les Rues de Marchienne et du Commerce);Zone rouge (2 h max);ambiguë;Rue du Bief du Moulin;2;tronçon ou numéros seulement : le tronçon entre les Rues de Marchienne et du Bief du Moulin le tronçon entre les Rues de Marchienne et du Commerce
+Rue du Commerce;Zone rouge (2 h max);ambiguë;Rue du Commerce;3;2 rues de ce nom à des endroits différents de la commune
+Rue du Comptoir;Zone rouge (2 h max);associée;Rue du Comptoir;2;
+Rue de Marchienne;Zone rouge (2 h max);ambiguë;Rue de Marchienne;30;6 rues de ce nom à des endroits différents de la commune
+Rue Arthur Pater;Zone rouge (2 h max);associée;Rue Arthur Pater;2;
+Rue du Collège;Zone rouge (2 h max);associée;Rue du Collège;1;
+Rue de la Justice;Zone rouge (2 h max);associée;Rue de la Justice;2;
+Rue de la Poterne;Zone rouge (2 h max);associée;Rue de la Poterne;1;
+Rue de la Régence;Zone rouge (2 h max);associée;Rue de la Régence;4;
+Rue de l'Aigle Noir;Zone rouge (2 h max);associée;Rue de l'Aigle Noir;1;
+Rue de l'Escalier;Zone rouge (2 h max);ambiguë;;0;nom proche dans OSM : « Rue de l'Escaille » — à vérifier
+Rue de Marcinelle;Zone rouge (2 h max);ambiguë;Rue de Marcinelle;13;4 rues de ce nom à des endroits différents de la commune
+Rue de l'Ecluse;Zone rouge (2 h max);ambiguë;Rue de l'Écluse;8;2 rues de ce nom à des endroits différents de la commune
+Rue de Montigny (ente la Rue du Pont Neuf et la Rue de la Montagne n° 22-70 / 13-65);Zone rouge (2 h max);ambiguë;Rue de Montigny;16;tronçon ou numéros seulement : ente la Rue du Pont Neuf et la Rue de la Montagne n° 22-70 / 13-65
+Rue des Gardes;Zone rouge (2 h max);associée;Rue des Gardes;2;
+Rue des Trois Pistolets;Zone rouge (2 h max);associée;Rue des Trois Pistolets;1;
+Rue des Trois Rois;Zone rouge (2 h max);associée;Rue des Trois Rois;1;
+Rue du Beffroi;Zone rouge (2 h max);associée;Rue du Beffroi;4;
+Rue de la Science;Zone rouge (2 h max);associée;Rue de la Science;4;
+Rue Charnoy;Zone rouge (2 h max);associée;Rue Charnoy;1;
+Rue du Dauphin;Zone rouge (2 h max);associée;Rue du Dauphin;3;
+Rue du Gouvernement;Zone rouge (2 h max);associée;Rue du Gouvernement;3;
+Rue du Laboratoire;Zone rouge (2 h max);associée;Rue du Laboratoire;3;
+Rue du Mouton Blanc;Zone rouge (2 h max);associée;Rue du Mouton Blanc;2;
+Rue du Palais;Zone rouge (2 h max);associée;Rue du Palais;2;
+Rue du Pont de Sambre;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue du Pont Neuf;Zone rouge (2 h max);ambiguë;Rue du Pont Neuf;5;2 rues de ce nom à des endroits différents de la commune
+Rue Emile Tumelaire (entre les Rues Charnoy, Vauban et le Boulevard De Fonta2-15);Zone rouge (2 h max);ambiguë;Rue Émile Tumelaire;8;tronçon ou numéros seulement : entre les Rues Charnoy, Vauban et le Boulevard De Fonta2-15
+Rue Ferrer;Zone rouge (2 h max);ambiguë;Rue du Résolu;17;8 rues de ce nom à des endroits différents de la commune
+Rue Gustave Nalinne;Zone rouge (2 h max);associée;Rue Gustave Nalinne;1;
+Rue Jean Monnet;Zone rouge (2 h max);associée;Rue Jean Monnet;3;
+Rue Montal;Zone rouge (2 h max);associée;Rue Montal;1;
+Rue Navez;Zone rouge (2 h max);associée;Rue Navez;1;
+Rue Neuve;Zone rouge (2 h max);ambiguë;Rue Neuve;7;4 rues de ce nom à des endroits différents de la commune
+Rue Olof Palme;Zone rouge (2 h max);associée;Rue Olof Palme;10;
+Rue des Peines Perdues;Zone rouge (2 h max);associée;Rue des Peines Perdues;3;
+Rue Prunieau;Zone rouge (2 h max);associée;Rue Prunieau;2;
+Rue Puissant d'Agimont;Zone rouge (2 h max);associée;Rue Puissant d'Agimont;1;
+Rue Turenne (entre le bouelvard Jacques Bertrand et la place Vauban n° 2-26 / 1-29);Zone rouge (2 h max);ambiguë;Rue Turenne;4;tronçon ou numéros seulement : entre le bouelvard Jacques Bertrand et la place Vauban n° 2-26 / 1-29
+Rue Charles II;Zone rouge (2 h max);associée;Rue Charles II;1;
+Rue du Grand Central;Zone rouge (2 h max);associée;Rue du Grand Central;14;
+Rue de la Digue;Zone rouge (2 h max);ambiguë;Rue de la Digue;4;2 rues de ce nom à des endroits différents de la commune
+Rue de Louvain;Zone rouge (2 h max);associée;Rue de Louvain;1;
+Rue des Rivages (entre la rue du Grand Central et le rond-point du Centre de Distribution Urbaine N5);Zone rouge (2 h max);ambiguë;Rue des Rivages;6;tronçon ou numéros seulement : entre la rue du Grand Central et le rond-point du Centre de Distribution Urbaine N5
+Grand'Rue (entre la rue Marie Danse et la Rue Cayauderie n° 2-280 / 1-227);Zone rouge (2 h max);ambiguë;Grand'Rue;14;tronçon ou numéros seulement : entre la rue Marie Danse et la Rue Cayauderie n° 2-280 / 1-227
+Pont Saint Roch;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue de la Villette;Zone rouge (2 h max);associée;Rue de la Villette;13;
+Avenue Marius Meurée;Zone rouge (2 h max);associée;Avenue Marius Meurée;9;
+Avenue de l'Europe;Zone verte (8 h max);ambiguë;Avenue de l'Europe;18;5 rues de ce nom à des endroits différents de la commune
+Avenue Général Michel;Zone verte (8 h max);associée;Avenue Général Michel;2;
+Avenue Gillieaux (partie sous le R9);Zone verte (8 h max);ambiguë;Avenue Gillieaux;2;tronçon ou numéros seulement : partie sous le R9
+Boulevard Alfred De Fontaine;Zone verte (8 h max);associée;Boulevard Alfred de Fontaine;4;
+Boulevard Emile Devreux;Zone verte (8 h max);associée;Boulevard Émile Devreux;8;
+Boulevard Ernest Solvay;Zone verte (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Boulevard Frans Dewandre;Zone verte (8 h max);associée;Boulevard Frans Dewandre;5;
+Boulevard Gustave Roullier;Zone verte (8 h max);associée;Boulevard Gustave Roullier;3;
+Boulevard Janson (Entre le Boulevard de Waterloo et l'Avenue Général Michel n° 38-92 / 33-pas de num);Zone verte (8 h max);ambiguë;;0;nom proche dans OSM : « Boulevard Paul Janson » — à vérifier
+Boulevard Joseph II;Zone verte (8 h max);associée;Boulevard Joseph II;6;
+Boulevard Pierre Mayence;Zone verte (8 h max);associée;Boulevard Pierre Mayence;5;
+Boulevard Zoé Drion;Zone verte (8 h max);associée;Boulevard Zoé Drion;2;
+Chemin de Halage;Zone verte (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Parking Gare de l'Ouest;Zone verte (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Place de l'Ouest;Zone verte (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Place de la Broucheterre;Zone verte (8 h max);associée;Place de la Broucheterre;1;
+Quai de Halage Bosquetville;Zone verte (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue des Rivages (entre la Rue Olof Palme et le rond-point du Centre de Distribution Urbaine, longeant le métro, en ce compris la partie sous le R9 et le métro));Zone verte (8 h max);ambiguë;Rue des Rivages;6;tronçon ou numéros seulement : entre la Rue Olof Palme et le rond-point du Centre de Distribution Urbaine, longeant le métro, en ce compris la partie sous le R9 et le métro)
+Rue Alfred Langlois;Zone verte (8 h max);associée;Rue Alfred Langlois;1;
+Rue Averroès;Zone verte (8 h max);associée;Rue Averroès;1;
+Rue Cambier Dupret;Zone verte (8 h max);associée;Rue Cambier Dupret;1;
+Rue Chavannes;Zone verte (8 h max);associée;Rue Chavannes;1;
+Rue Clément Lyon;Zone verte (8 h max);associée;Rue Clément Lyon;2;
+Rue d'Angleterre;Zone verte (8 h max);associée;Rue d'Angleterre;2;
+Rue d'Assaut;Zone verte (8 h max);ambiguë;Rue du Pas de Charge;4;3 rues de ce nom à des endroits différents de la commune
+Rue de Bosquetville;Zone verte (8 h max);ambiguë;;0;nom proche dans OSM : « Rue Bosquetville » — à vérifier
+Chaussée de Bruxelles (Espace sous le R9);Zone verte (8 h max);ambiguë;Chaussée de Bruxelles;56;tronçon ou numéros seulement : Espace sous le R9
+Rue de l'Acier (Espace sous le R9);Zone verte (8 h max);ambiguë;;0;nom proche dans OSM : « Rue de l'Asie » — à vérifier
+Rue de l'Athénée;Zone verte (8 h max);associée;Rue de l'Athénée;2;
+Rue de la Broucheterre (entre le R9 et le Square Jules Hiernaux n° 1-11);Zone verte (8 h max);ambiguë;Rue de la Broucheterre;8;tronçon ou numéros seulement : entre le R9 et le Square Jules Hiernaux n° 1-11
+Rue de la Garenne;Zone verte (8 h max);associée;Rue de la Garenne;5;
+Rue de la Neuville;Zone verte (8 h max);associée;Rue de la Neuville;3;
+Rue de l'Ancre (en ce compris l'espace jouxtant directement la voie publique à hauteur du Grand Palais));Zone verte (8 h max);ambiguë;Rue de l'Ancre;13;tronçon ou numéros seulement : en ce compris l'espace jouxtant directement la voie publique à hauteur du Grand Palais)
+Rue de Montigny (entre la Rue du Pont Neuf et la Chaussée de Charleroi n° 74-198 / 81-181);Zone verte (8 h max);ambiguë;Rue de Montigny;16;tronçon ou numéros seulement : entre la Rue du Pont Neuf et la Chaussée de Charleroi n° 74-198 / 81-181
+Rue des Prés Bellevaux;Zone verte (8 h max);associée;Rue des Prés Bellevaux;1;
+Rue des Sports;Zone verte (8 h max);associée;Rue des Sports;2;
+Rue d'Italie;Zone verte (8 h max);associée;Rue d'Italie;1;
+Rue du Bocage;Zone verte (8 h max);associée;Rue du Bocage;1;
+Rue du Fort;Zone verte (8 h max);associée;Rue du Fort;2;
+Rue du Mambourg;Zone verte (8 h max);associée;Rue du Mambourg;1;
+Rue Auguste Cador;Zone verte (8 h max);associée;Rue Auguste Cador;1;
+Rue du Parc;Zone verte (8 h max);ambiguë;Rue du Parc;4;3 rues de ce nom à des endroits différents de la commune
+Rue Emile Tumelaire (entre le Boulevard Pierre Mayence et le Boulevard Alfred de Fontaine));Zone verte (8 h max);ambiguë;Rue Émile Tumelaire;8;tronçon ou numéros seulement : entre le Boulevard Pierre Mayence et le Boulevard Alfred de Fontaine)
+Rue Fernande Volral;Zone verte (8 h max);associée;Rue Fernande Volral;1;
+Rue Huart Chapel;Zone verte (8 h max);associée;Rue Huart Chapel;2;
+Rue Isaac;Zone verte (8 h max);associée;Rue Isaac;1;
+Rue Lebeau;Zone verte (8 h max);associée;Rue Lebeau;2;
+Rue Léon Bernus;Zone verte (8 h max);associée;Rue Léon Bernus;3;
+Rue Turenne (entre l'avenue de l'Europe et le boulevard Jacques Bertrand n° 28-76 / 21-67);Zone verte (8 h max);ambiguë;Rue Turenne;4;tronçon ou numéros seulement : entre l'avenue de l'Europe et le boulevard Jacques Bertrand n° 28-76 / 21-67
+Rue Willy Ernst;Zone verte (8 h max);associée;Rue Willy Ernst;4;
+Rue Zénobe Gramme;Zone verte (8 h max);ambiguë;Rue Fernand Dineur;5;3 rues de ce nom à des endroits différents de la commune
+Square Jules Hiernaux;Zone verte (8 h max);associée;Square Jules Hiernaux;8;
+Rue d'Orléans;Zone verte (8 h max);associée;Rue d'Orléans;3;
+Avenue Gillieaux (n° 2-46 / 1-43);Zone blanche (8 h max);ambiguë;Avenue Gillieaux;2;tronçon ou numéros seulement : n° 2-46 / 1-43
+Rue du poirier;Zone blanche (8 h max);ambiguë;Rue du Poirier;7;2 rues de ce nom à des endroits différents de la commune
+Rue Spinois;Zone blanche (8 h max);associée;Rue Spinois;7;
+Rue Emile Tumelaire (Entre le Boulevard Mayence et la Rue Brigade Piron n° 88-94 / 103-115);Zone blanche (8 h max);ambiguë;Rue Émile Tumelaire;8;tronçon ou numéros seulement : Entre le Boulevard Mayence et la Rue Brigade Piron n° 88-94 / 103-115
+Rue Coleau;Zone blanche (8 h max);associée;Rue Coleau;1;
+Rue de la Paix;Zone blanche (8 h max);ambiguë;Rue de Sainte-Aldegonde;10;4 rues de ce nom à des endroits différents de la commune
+Rue Goor;Zone blanche (8 h max);associée;Rue Goor;1;
+Rue Neuve;Zone blanche (8 h max);ambiguë;Rue Neuve;7;4 rues de ce nom à des endroits différents de la commune
+Chaussée de Charleroi (Entre l'accès du R9 et la Rue Jean Jaurès n° 330-452 / 371-pas de num);Zone blanche (8 h max);ambiguë;Chaussée de Charleroi;17;tronçon ou numéros seulement : Entre l'accès du R9 et la Rue Jean Jaurès n° 330-452 / 371-pas de num
+Grand'Rue;Zone blanche (8 h max);ambiguë;Grand'Rue;14;2 rues de ce nom à des endroits différents de la commune
+Rue Aimé Mignolet;Zone blanche (8 h max);associée;Rue Aimé Mignolet;2;
+Rue Bois Monceu;Zone blanche (8 h max);associée;Rue Bois Monceu;1;
+Rue Brigade Piron;Zone blanche (8 h max);associée;Rue Brigade Piron;4;
+Rue de la Brasserie;Zone blanche (8 h max);associée;Rue de la Brasserie;1;
+Rue du Cuffat;Zone blanche (8 h max);ambiguë;Rue de la Digue;4;2 rues de ce nom à des endroits différents de la commune
+Rue de la Paix;Zone blanche (8 h max);ambiguë;Rue de Sainte-Aldegonde;10;4 rues de ce nom à des endroits différents de la commune
+Rue de la Rivelaine;Zone blanche (8 h max);associée;Rue de la Rivelaine;5;
+Rue de l'Angle;Zone blanche (8 h max);ambiguë;Rue de la Petite Main;3;2 rues de ce nom à des endroits différents de la commune
+Rue des Molettes;Zone blanche (8 h max);associée;Rue des Molettes;1;
+Rue du Canonnier;Zone blanche (8 h max);associée;Rue du Canonnier;1;
+Rue du Commerce;Zone blanche (8 h max);ambiguë;Rue du Commerce;3;2 rues de ce nom à des endroits différents de la commune
+Rue du Pays de Liège;Zone blanche (8 h max);associée;Rue du Pays de Liège;1;
+Rue Paul Janson;Zone blanche (8 h max);ambiguë;Rue Léopold Tombelle;10;4 rues de ce nom à des endroits différents de la commune
+Rue Saint-Charles;Zone blanche (8 h max);associée;Rue Saint-Charles;4;
+Rue Spinois;Zone blanche (8 h max);associée;Rue Spinois;7;
+Rue t'Serclaes de Tilly;Zone blanche (8 h max);associée;Rue t'Serclaes de Tilly;1;
+Rue Jean Jaures;Zone blanche (8 h max);ambiguë;Rue Frans Michiels;24;8 rues de ce nom à des endroits différents de la commune
+Rue Cité de l'Europe;Zone blanche (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue de la Vieille Place;Zone blanche (8 h max);associée;Rue de la Vieille Place;1;
+Place Elie Delferrière;Zone blanche (8 h max);associée;Place Élie Delférrière;1;
+Rue Barvais;Zone blanche (8 h max);associée;Rue Barvais;1;
+Rue Blanchard;Zone blanche (8 h max);associée;Rue Blanchard;1;
+Rue de Lodelinsart (Jusqu'à la Rue Tourette);Zone blanche (8 h max);ambiguë;Rue de Lodelinsart;17;tronçon ou numéros seulement : Jusqu'à la Rue Tourette
+Rue Etienne Dourlet;Zone blanche (8 h max);associée;Rue Etienne Dourlet;1;
+Rue Draily;Zone blanche (8 h max);ambiguë;Rue du Grand Bourdia;2;2 rues de ce nom à des endroits différents de la commune
+Rue du Prince;Zone blanche (8 h max);ambiguë;Rue du Prince;3;2 rues de ce nom à des endroits différents de la commune
+Rue du Roton;Zone blanche (8 h max);associée;Rue du Roton;7;
+Rue Marie Danse;Zone blanche (8 h max);associée;Rue Marie Danse;1;
+Rue Patrice Lumumba;Zone blanche (8 h max);associée;Rue Patrice Lumumba;1;
+Rue Pige au Croly (Entre les Rues Blanchard et du Roton n° 2-168 / 35-107);Zone blanche (8 h max);ambiguë;Rue Pige au Croly;4;tronçon ou numéros seulement : Entre les Rues Blanchard et du Roton n° 2-168 / 35-107
+Rue Tourette;Zone blanche (8 h max);associée;Rue Tourette;4;
+Rue de la Cayauderie;Zone blanche (8 h max);ambiguë;Rue de la Cayauderie;12;2 rues de ce nom à des endroits différents de la commune
+Rue Sainte-Barbe;Zone blanche (8 h max);associée;Rue Sainte-Barbe;1;
+Rue Samaritaine;Zone blanche (8 h max);associée;Rue Samaritaine;5;
+Rue Bois del Bol;Zone blanche (8 h max);associée;Rue Bois Del Bol;1;
+Rue Laviolette;Zone blanche (8 h max);associée;Rue Laviolette;1;
+Rue de la Broucheterre (entre le R9 et la rue de Namur n° pas de num- 124 / 19-173);Zone blanche (8 h max);ambiguë;Rue de la Broucheterre;8;tronçon ou numéros seulement : entre le R9 et la rue de Namur n° pas de num- 124 / 19-173
+Rue Omer Lefèvre;Zone blanche (8 h max);associée;Rue Omer Lefèvre;1;
+Grand'Place;Zone blanche (8 h max);associée;Grand'Place;1;
+Place de la Villette;Zone blanche (8 h max);associée;Place de la Villette;1;
+Rue Albert Brachet;Zone blanche (8 h max);associée;Rue Albert Brachet;3;
+Rue Erasme;Zone blanche (8 h max);ambiguë;Rue Erasme;2;2 rues de ce nom à des endroits différents de la commune
+Rue Arcade Douchamps;Zone blanche (8 h max);associée;Rue Arcade Douchamps;2;
+Rue Aurélien Thibaut;Zone blanche (8 h max);associée;Rue Aurélien Thibaut;1;
+Rue Pierre Baily;Zone blanche (8 h max);associée;Rue Pierre Baily;1;
+Rue Eugène Hins;Zone blanche (8 h max);ambiguë;Rue Eugène Hins;6;2 rues de ce nom à des endroits différents de la commune
+Rue Cliquet Emile;Zone blanche (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue Cognioul;Zone blanche (8 h max);associée;Rue Cognioul;1;
+Rue de l'Ecole de Marcinelle;Zone blanche (8 h max);ambiguë;Rue de l'École de Marcinelle;8;2 rues de ce nom à des endroits différents de la commune
+Rue de l'Ange;Zone blanche (8 h max);associée;Rue de l'Ange;1;
+Rue de l'Hotel de Ville;Zone blanche (8 h max);associée;Rue de l'Hôtel de Ville;2;
+Rue Delestienne;Zone blanche (8 h max);associée;Rue Delestienne;1;
+Rue des Bans;Zone blanche (8 h max);associée;Rue des Bans;1;
+Rue des Boussignats;Zone blanche (8 h max);associée;Rue des Boussignats;1;
+Rue des Eglantiers;Zone blanche (8 h max);associée;Rue des Églantiers;1;
+Rue des Glacières;Zone blanche (8 h max);associée;Rue des Glacières;1;
+Rue des Haies (Entre les Rues de l'Ange et du Grand Pont n° 2-58 / 1-77);Zone blanche (8 h max);ambiguë;Rue des Haies;5;tronçon ou numéros seulement : Entre les Rues de l'Ange et du Grand Pont n° 2-58 / 1-77
+Rue des Prés Bellevaux;Zone blanche (8 h max);associée;Rue des Prés Bellevaux;1;
+Rue du Basson;Zone blanche (8 h max);associée;Rue du Basson;2;
+Rue du Bierchamps;Zone blanche (8 h max);associée;Rue du Bierchamps;4;
+Rue du Cherbois (Jusqu'à la Rue de la Vieille Place);Zone blanche (8 h max);ambiguë;Rue du Cherbois;1;tronçon ou numéros seulement : Jusqu'à la Rue de la Vieille Place
+Rue du Grand Pont;Zone blanche (8 h max);associée;Rue du Grand Pont;2;
+Rue du Lavoir;Zone blanche (8 h max);associée;Rue du Lavoir;2;
+Rue Edmond Honoré (anc. rue du Parc);Zone blanche (8 h max);associée;Rue Edmond Honoré;1;anc. rue du Parc
+Rue du Tir;Zone blanche (8 h max);associée;Rue du Tir;1;
+Rue du Tombois;Zone blanche (8 h max);associée;Rue du Tombois;1;
+Rue Emile Nonnon;Zone blanche (8 h max);associée;Rue Émile Nonnon;2;
+Rue Eudore Pirmez;Zone blanche (8 h max);associée;Rue Eudore Pirmez;1;
+Rue Falleur et Schmidt;Zone blanche (8 h max);associée;Rue Falleur et Schmidt;1;
+Rue Georges Dehont;Zone blanche (8 h max);associée;Rue Georges Dehont;1;
+Rue Henri Dunant;Zone blanche (8 h max);ambiguë;Rue Henri Dunant;3;2 rues de ce nom à des endroits différents de la commune
+Rue de Carmaux;Zone blanche (8 h max);ambiguë;Rue Frans Michiels;24;8 rues de ce nom à des endroits différents de la commune
+Rue Jules Bordet;Zone blanche (8 h max);associée;Rue Jules Bordet;1;
+Rue Jules Bordet;Zone blanche (8 h max);associée;Rue Jules Bordet;1;
+Rue Major Alfred Servais;Zone blanche (8 h max);associée;Rue Major Alfred Servais;2;
+Rue Sabatier;Zone blanche (8 h max);associée;Rue Sabatier;1;
+Rue Victor Baux;Zone blanche (8 h max);associée;Rue Victor Baux;1;
+Rue Vital Francoisse;Zone blanche (8 h max);associée;Rue Vital Françoisse;5;
+Rue Zenobe Gramme;Zone blanche (8 h max);ambiguë;Rue Fernand Dineur;5;3 rues de ce nom à des endroits différents de la commune
+Sentier de la Grosse Mer;Zone blanche (8 h max);associée;Sentier de la Grosse Mer;1;
+Square Papart;Zone blanche (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue Paul Lambert;Zone blanche (8 h max);associée;Rue Paul Lambert;2;
+Rue Delimborg;Zone blanche (8 h max);associée;Rue Delimborg;1;
+Rue Alfred Leroy;Zone blanche (8 h max);associée;Rue Alfred Leroy;3;
+Rue de Corbigny;Zone blanche (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Avenue de Philippeville (n° 182-218);Zone blanche (8 h max);ambiguë;Avenue de Philippeville;6;tronçon ou numéros seulement : n° 182-218
+Rue Chantier Lixon;Zone blanche (8 h max);associée;Rue Chantier Lixon;1;
+Rue des Cheminots;Zone blanche (8 h max);associée;Rue des Cheminots;2;
+Rue des Damzelles;Zone blanche (8 h max);associée;Rue des Damzelles;1;
+Rue des Francs;Zone blanche (8 h max);associée;Rue des Francs;2;
+Rue Charles Ernest;Zone blanche (8 h max);associée;Rue Charles Ernest;2;
+Rue Henry Mommens;Zone blanche (8 h max);ambiguë;;0;nom proche dans OSM : « Rue Henri Mommens » — à vérifier
+Rue Julien Dulait;Zone blanche (8 h max);associée;Rue Julien Dulait;1;
+Rue Libioulle;Zone blanche (8 h max);associée;Rue Libioulle;1;
+Rue Léopold Tombelle;Zone blanche (8 h max);associée;Rue Léopold Tombelle;6;
+Avenue Géronhaies;Zone blanche (8 h max);associée;Avenue Géronhaies;1;
+Impasse Leclercq;Zone blanche (8 h max);associée;Impasse Leclercq;1;
+Rue Volta;Zone blanche (8 h max);associée;Rue Volta;1;
+Ruelle Saint Roch;Zone blanche (8 h max);ambiguë;;0;nom proche dans OSM : « Rue Saint-Roch » — à vérifier
+Avenue Emile Rousseaux;Zone blanche (8 h max);associée;Avenue Emile Rousseaux;1;
+Rue des Monts;Zone blanche (8 h max);associée;Rue des Monts;1;
+Rue Oppermann;Zone blanche (8 h max);associée;Rue Oppermann;1;
+Rue Bultot;Zone blanche (8 h max);associée;Rue Bultot;1;
+Rue du Maka;Zone blanche (8 h max);associée;Rue du Maka;1;
+Rue du Vieux Moulin (Entre les rues du Grand Pont et Bultot n° 2-90 / 1-93);Zone blanche (8 h max);ambiguë;Rue du Vieux Moulin;2;tronçon ou numéros seulement : Entre les rues du Grand Pont et Bultot n° 2-90 / 1-93
+Avenue Astrid;Zone blanche (8 h max);associée;Avenue Astrid;1;
+Avenue de la Paix (Entre l'Avenue Astrid et la Rue Jules Bordet n° 2-24 / 1-17);Zone blanche (8 h max);ambiguë;Avenue de la Paix;1;tronçon ou numéros seulement : Entre l'Avenue Astrid et la Rue Jules Bordet n° 2-24 / 1-17
+Rue Chapelle Beaussart (Entre l'Avenue Paul Pastur et la Rue Vital Françoisse n° 182-270 / 111-153);Zone blanche (8 h max);ambiguë;Rue Chapelle Beaussart;3;tronçon ou numéros seulement : Entre l'Avenue Paul Pastur et la Rue Vital Françoisse n° 182-270 / 111-153
+Avenue Albert 1er (Jusqu'à l'Avenue Astrid);Zone blanche (8 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue de la Belle-vue (Entre les Rues Albert Brachet et Falleur et Schmidt n° 90-120 / 93-127);Zone blanche (8 h max);ambiguë;Rue de la Belle-Vue;12;tronçon ou numéros seulement : Entre les Rues Albert Brachet et Falleur et Schmidt n° 90-120 / 93-127
+Rue de Mons;Zone turquoise (3 h gratuites);ambiguë;Rue de Mons;32;3 rues de ce nom à des endroits différents de la commune
+Avenue Paul Pastur (n° (excepté le tronçon allant du 300 au 416 côté pair et du 277 au 389 côté impair));Zone turquoise (3 h gratuites);ambiguë;Avenue Paul Pastur;23;tronçon ou numéros seulement : n° (excepté le tronçon allant du 300 au 416 côté pair et du 277 au 389 côté impair)
+Avenue Eugène Mascaux (n° jusqu’à hauteur du R3 / 2-486 / 1-563);Zone turquoise (3 h gratuites);ambiguë;Avenue Eugène Mascaux;17;tronçon ou numéros seulement : n° jusqu’à hauteur du R3 / 2-486 / 1-563
+Rue de l'Eglise (n° entre le numéro 10 et la Rue Caisse);Zone turquoise (3 h gratuites);ambiguë;Rue de l'Église;9;tronçon ou numéros seulement : n° entre le numéro 10 et la Rue Caisse
+Avenue Paul Pastur (n° 34 – 426 / 21 – 415);Zone turquoise (3 h gratuites);ambiguë;Avenue Paul Pastur;23;tronçon ou numéros seulement : n° 34 – 426 / 21 – 415
+Avenue Paul Pastur (entre la Place Roger Desaise et la Rue de l’Eglise n° 2a-20 / 9-11);Zone turquoise (3 h gratuites);ambiguë;Avenue Paul Pastur;23;tronçon ou numéros seulement : entre la Place Roger Desaise et la Rue de l’Eglise n° 2a-20 / 9-11
+Rue Joseph Wauters;Zone turquoise (3 h gratuites);ambiguë;Rue Joseph Wauters;19;7 rues de ce nom à des endroits différents de la commune
+Place Louis Delhaize;Zone turquoise (3 h gratuites);associée;Place Louis Delhaize;8;
+Rue René Delhaize;Zone turquoise (3 h gratuites);associée;Rue René Delhaize;2;
+Sentier Delhaize;Zone turquoise (3 h gratuites);associée;Sentier Delhaize;1;
+Chaussée Impériale;Zone turquoise (3 h gratuites);associée;Chaussée Impériale;12;
+Chaussée de Lodelinsart ((entre la Rue Grisar et la Chaussée de Fleurus) n° 2-162 / 1-143);Zone turquoise (3 h gratuites);ambiguë;Chaussée de Lodelinsart;9;tronçon ou numéros seulement : (entre la Rue Grisar et la Chaussée de Fleurus) n° 2-162 / 1-143
+Chaussée de Fleurus ((entre la Chaussée de Châtelet et la Place Saint-Pierre) n° 2-184 / 1-289);Zone turquoise (3 h gratuites);ambiguë;Chaussée de Fleurus;28;tronçon ou numéros seulement : (entre la Chaussée de Châtelet et la Place Saint-Pierre) n° 2-184 / 1-289
+Chaussée de Châtelet;Zone turquoise (3 h gratuites);ambiguë;Chaussée de Châtelet;29;2 rues de ce nom à des endroits différents de la commune
+Rue Devillez (entre la Chaussée de Châtelet et la Rue de l'Hôpital);Zone turquoise (3 h gratuites);ambiguë;Rue Devillez;3;tronçon ou numéros seulement : entre la Chaussée de Châtelet et la Rue de l'Hôpital
+Rue de l'Hôpital;Zone turquoise (3 h gratuites);ambiguë;Rue de l'Hôpital;9;2 rues de ce nom à des endroits différents de la commune
+Place Chantraine (sur le flanc Ouest, entre la Rue de l'Hôpital et la Rue Devillez, le long de la chaussée longeant les immeubles 29 à 51);Zone turquoise (3 h gratuites);ambiguë;Place Chantraine;1;tronçon ou numéros seulement : sur le flanc Ouest, entre la Rue de l'Hôpital et la Rue Devillez, le long de la chaussée longeant les immeubles 29 à 51
+Rue Marguerite Depasse ((entre la chaussée de Châtelet et le Sentier de la Remise) n° 1-6 / 1-31);Zone turquoise (3 h gratuites);ambiguë;Rue Marguerite Depasse;4;tronçon ou numéros seulement : (entre la chaussée de Châtelet et le Sentier de la Remise) n° 1-6 / 1-31
+Rue Jean Jaurès;Zone turquoise (3 h gratuites);ambiguë;Rue Frans Michiels;24;8 rues de ce nom à des endroits différents de la commune
+Rue des Hayettes;Zone turquoise (3 h gratuites);ambiguë;Rue des Hayettes;9;4 rues de ce nom à des endroits différents de la commune
+Rue Léonard Misonne;Zone turquoise (3 h gratuites);associée;Rue Léonard Misonne;1;
+Sentier Baltard;Zone turquoise (3 h gratuites);associée;Sentier Baltard;1;
+Sentier de la Ferme;Zone turquoise (3 h gratuites);associée;Sentier de la Ferme;1;

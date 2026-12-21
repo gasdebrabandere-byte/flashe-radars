@@ -1,0 +1,53 @@
+# Wavre — Règlement complémentaire de circulation routière (stationnement payant) et règlement-redevance — Conseil communal du 16 décembre 2025
+# Source : https://www.wavre.be/sites/wavre/files/media/file/Proces%20verbal%20anonymise%2016%20decembre%202025%2019%2000.pdf (règlement du 2025-12-16)
+# Généré le 2026-12-21 : 39 associées, 6 ambiguës, 4 introuvables
+rue_reglement;regime;statut;rue_osm;troncons_osm;remarque
+Place Cardinal Mercier;Zone payante (2 h max);associée;Place Cardinal Mercier;2;
+Rue de Nivelles (tronçon compris entre la place de l'Hôtel de Ville et la rue des Carabiniers);Zone payante (2 h max);ambiguë;Rue de Nivelles;5;tronçon ou numéros seulement : tronçon compris entre la place de l'Hôtel de Ville et la rue des Carabiniers
+Rue du Chemin de Fer;Zone payante (2 h max);associée;Rue du Chemin de Fer;2;
+Rue du Pont du Christ;Zone payante (2 h max);associée;Rue du Pont du Christ;9;
+Rue Haute;Zone payante (2 h max);associée;Rue Haute;2;
+Avenue des Déportés;Zone payante (2 h max, sauf carte de stationnement);associée;Avenue des Déportés;5;
+Avenue des Mésanges;Zone payante (2 h max, sauf carte de stationnement);associée;Avenue des Mésanges;4;
+Chaussée de Louvain (tronçon compris entre la place Bosch et l'avenue des Princes);Zone payante (2 h max, sauf carte de stationnement);ambiguë;Chaussée de Louvain;31;tronçon ou numéros seulement : tronçon compris entre la place Bosch et l'avenue des Princes
+Chemin de la Sucrerie;Zone payante (2 h max, sauf carte de stationnement);associée;Chemin de la Sucrerie;5;
+Courte rue du Béguinage;Zone payante (2 h max, sauf carte de stationnement);associée;Courte Rue du Béguinage;1;
+Courte rue du Stoffé;Zone payante (2 h max, sauf carte de stationnement);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Place Alphonse Bosch;Zone payante (2 h max, sauf carte de stationnement);associée;Place Alphonse Bosch;7;
+Place de l'Hôtel de Ville;Zone payante (2 h max, sauf carte de stationnement);associée;Place de l'Hôtel de Ville;2;
+Place de la Cure;Zone payante (2 h max, sauf carte de stationnement);associée;Place de la Cure;2;
+Place des Carmes;Zone payante (2 h max, sauf carte de stationnement);associée;Place des Carmes;2;
+Place Henri Berger;Zone payante (2 h max, sauf carte de stationnement);associée;Place Henri Berger;8;
+Pont des Amours;Zone payante (2 h max, sauf carte de stationnement);associée;Pont des Amours;3;
+Pont Neuf;Zone payante (2 h max, sauf carte de stationnement);associée;Pont Neuf;3;
+Quai aux Huîtres;Zone payante (2 h max, sauf carte de stationnement);associée;Quai aux Huitres;1;
+Quai du Trompette;Zone payante (2 h max, sauf carte de stationnement);associée;Quai du Trompette;7;
+Rue Barbier;Zone payante (2 h max, sauf carte de stationnement);associée;Rue Barbier;1;
+Rue Cense de Flandres;Zone payante (2 h max, sauf carte de stationnement);ambiguë;;0;nom proche dans OSM : « Rue Cense de Flandre » — à vérifier
+Rue Chapelle Sainte-Elisabeth;Zone payante (2 h max, sauf carte de stationnement);associée;Rue Chapelle Sainte-Elisabeth;2;
+Rue Charles Sambon;Zone payante (2 h max, sauf carte de stationnement);associée;Rue Charles Sambon;1;
+Rue Constant Deraedts;Zone payante (2 h max, sauf carte de stationnement);ambiguë;;0;nom proche dans OSM : « Rue Constant de Raedt » — à vérifier
+Rue de Bruxelles;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de Bruxelles;2;
+Rue de Flandre;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de Flandre;1;
+Rue de l'Ermitage;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de l'Ermitage;3;
+Rue de l'Escaille;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de l'Escaille;1;
+Rue de l'Hôtel;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de l'Hôtel;1;
+Rue de la Cure;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de la Cure;1;
+Rue de la Limite;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de la Limite;1;
+Rue de la Source;Zone payante (2 h max, sauf carte de stationnement);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue de Namur;Zone payante (2 h max, sauf carte de stationnement);associée;Rue de Namur;11;
+Rue de Nivelles (tronçon compris entre la rue Provinciale et la rue des Carabiniers);Zone payante (2 h max, sauf carte de stationnement);ambiguë;Rue de Nivelles;5;tronçon ou numéros seulement : tronçon compris entre la rue Provinciale et la rue des Carabiniers
+Rue des Brasseries;Zone payante (2 h max, sauf carte de stationnement);associée;Rue des Brasseries;1;
+Rue des Carabiniers;Zone payante (2 h max, sauf carte de stationnement);associée;Rue des Carabiniers;1;
+Rue des Fontaines;Zone payante (2 h max, sauf carte de stationnement);associée;Rue des Fontaines;4;
+Rue des Volontaires;Zone payante (2 h max, sauf carte de stationnement);associée;Rue des Volontaires;1;
+Rue du 4 août;Zone payante (2 h max, sauf carte de stationnement);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue du Béguinage;Zone payante (2 h max, sauf carte de stationnement);associée;Rue du Béguinage;2;
+Rue du Commerce;Zone payante (2 h max, sauf carte de stationnement);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rue du Gravier;Zone payante (2 h max, sauf carte de stationnement);associée;Rue du Gravier;1;
+Rue du Moulin à Vent;Zone payante (2 h max, sauf carte de stationnement);associée;Rue du Moulin à vent;3;
+Rue du Pont st Jean;Zone payante (2 h max, sauf carte de stationnement);associée;Rue du Pont Saint Jean;7;
+Rue Florimond Letroye;Zone payante (2 h max, sauf carte de stationnement);associée;Rue Florimond Letroye;3;
+Rue Lambert Fortune;Zone payante (2 h max, sauf carte de stationnement);associée;Rue Lambert Fortune;3;
+Rue Théophile Piat;Zone payante (2 h max, sauf carte de stationnement);associée;Rue Théophile Piat;2;
+Ruelle des vieux Fossés;Zone payante (2 h max, sauf carte de stationnement);ambiguë;;0;nom proche dans OSM : « Rue des Vieux Fossés » — à vérifier

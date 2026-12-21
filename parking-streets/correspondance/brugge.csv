@@ -1,0 +1,375 @@
+# Bruges — Retributiereglement op het parkeren (gemeenteraad 24/10/2022, geldig vanaf 1/1/2023), bijlage 1 + Aanvullend reglement Brugse binnenstad (16/01/2017)
+# Source : https://www.brugge.be/sites/default/files/2024-02/RetributiereglementParkeren.pdf (règlement du 2022-10-24)
+# Généré le 2026-12-21 : 309 associées, 24 ambiguës, 38 introuvables
+rue_reglement;regime;statut;rue_osm;troncons_osm;remarque
+'s-Gravenhof;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Essenboomstraat;Centre-ville payant (binnenstad);associée;Essenboomstraat;2;
+Jozef Suvéestraat;Centre-ville payant (binnenstad);associée;Jozef Suvéestraat;1;
+'s-Gravenstraat;Centre-ville payant (binnenstad);associée;'s-Gravenstraat;2;
+Eugeen Van Steenkistestraat;Centre-ville payant (binnenstad);associée;Eugeen Van Steenkistestraat;3;
+Julius en Maurits Sabbestraat;Centre-ville payant (binnenstad);associée;Julius en Maurits Sabbestraat;2;
+'t Pand;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Ezelstraat;Centre-ville payant (binnenstad);associée;Ezelstraat;15;
+Kalkovenstraat;Centre-ville payant (binnenstad);associée;Kalkovenstraat;1;
+'t Zand;Centre-ville payant (binnenstad);associée;'t Zand;6;
+Freren Fonteinstraat;Centre-ville payant (binnenstad);associée;Freren Fonteinstraat;1;
+Kammakersstraat;Centre-ville payant (binnenstad);associée;Kammakersstraat;1;
+'t Zweerd;Centre-ville payant (binnenstad);associée;'t Zweerd;1;
+Fonteinstraat;Centre-ville payant (binnenstad);associée;Fonteinstraat;2;
+Kandelaarstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Wandelaarstraat » — à vérifier
+Academiestraat;Centre-ville payant (binnenstad);associée;Academiestraat;2;
+Frank Van Ackerpromenade;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Kapelstraat;Centre-ville payant (binnenstad);associée;Kapelstraat;2;
+Achiel Van Ackerplein;Centre-ville payant (binnenstad);associée;Achiel Van Ackerplein;3;
+Ganzenplein;Centre-ville payant (binnenstad);associée;Ganzenplein;1;
+Karthuizerinnenstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Kartuizerinnenstraat » — à vérifier
+Adriaan Willaertstraat;Centre-ville payant (binnenstad);associée;Adriaan Willaertstraat;2;
+Ganzenstraat;Centre-ville payant (binnenstad);associée;Ganzenstraat;3;
+Kastanjeboomstraati;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Kastanjeboomstraat » — à vérifier
+Albrecht Rodenbachstraat;Centre-ville payant (binnenstad);associée;Albrecht Rodenbachstraat;1;
+Gapaardstraat;Centre-ville payant (binnenstad);associée;Gapaardstraat;2;
+Katelijnestraat;Centre-ville payant (binnenstad);associée;Katelijnestraat;14;
+Andreas Wydtstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Andreas Wydtsstraat » — à vérifier
+Garenmarkt;Centre-ville payant (binnenstad);associée;Garenmarkt;3;
+Katelijnevest;Centre-ville payant (binnenstad);associée;Katelijnevest;1;
+Annuntiatenstraat;Centre-ville payant (binnenstad);associée;Annuntiatenstraat;5;
+Garsoenstraat;Centre-ville payant (binnenstad);associée;Garsoenstraat;1;
+Kazernevest;Centre-ville payant (binnenstad);associée;Kazernevest;9;
+Arsenaalstraat;Centre-ville payant (binnenstad);associée;Arsenaalstraat;4;
+Geernaartstraat;Centre-ville payant (binnenstad);associée;Geernaartstraat;1;
+Keersstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Kwekersstraat » — à vérifier
+Artoisstraat;Centre-ville payant (binnenstad);associée;Artoisstraat;1;
+Geerolfstraat;Centre-ville payant (binnenstad);associée;Geerolfstraat;1;
+Kegelschoolstraat;Centre-ville payant (binnenstad);associée;Kegelschoolstraat;1;
+Augustijnenrei;Centre-ville payant (binnenstad);associée;Augustijnenrei;4;
+Geerwijnstraat;Centre-ville payant (binnenstad);associée;Geerwijnstraat;2;
+Kelkstraat;Centre-ville payant (binnenstad);associée;Kelkstraat;1;
+Azijnstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Zwijnstraat » — à vérifier
+Geldmuntstraat;Centre-ville payant (binnenstad);associée;Geldmuntstraat;3;
+Kemelstraat;Centre-ville payant (binnenstad);associée;Kemelstraat;1;
+Bakkerstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Bakkersstraat » — à vérifier
+Genthof;Centre-ville payant (binnenstad);associée;Genthof;3;
+Kersenboomstraat;Centre-ville payant (binnenstad);associée;Kersenboomstraat;1;
+Baliestraat;Centre-ville payant (binnenstad);associée;Baliestraat;3;
+Gentpoortstraat (2-60 en 1-65);Centre-ville payant (binnenstad);ambiguë;Gentpoortstraat;13;tronçon ou numéros seulement : 2-60 en 1-65
+Ketsbruggestraat;Centre-ville payant (binnenstad);associée;Ketsbruggestraat;4;
+Balsemboomstraat;Centre-ville payant (binnenstad);associée;Balsemboomstraat;5;
+Gentpoortstraat 62-64-66;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Kipstraat;Centre-ville payant (binnenstad);associée;Kipstraat;1;
+Balstraat;Centre-ville payant (binnenstad);associée;Balstraat;2;
+Gentpoortvest;Centre-ville payant (binnenstad);associée;Gentpoortvest;4;
+Klaverstraat;Centre-ville payant (binnenstad);associée;Klaverstraat;4;
+Bapaumestraat;Centre-ville payant (binnenstad);associée;Bapaumestraat;1;
+Gevangenisstraat;Centre-ville payant (binnenstad);associée;Gevangenisstraat;1;
+Kleine Heilige Geeststraat;Centre-ville payant (binnenstad);associée;Kleine Heilige-Geeststraat;1;
+Beeldenmakersstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Gieterijstraat;Centre-ville payant (binnenstad);associée;Gieterijstraat;2;
+Kleine Hertsbergestraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Beenhouwersstraat;Centre-ville payant (binnenstad);associée;Beenhouwersstraat;4;
+Giststraat;Centre-ville payant (binnenstad);associée;Giststraat;1;
+Kleine Hoedenmakersstraat;Centre-ville payant (binnenstad);associée;Kleine Hoedenmakersstraat;1;
+Begijnhof;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Gloribusstraat;Centre-ville payant (binnenstad);associée;Gloribusstraat;1;
+Kleine Hoefijzerstraat;Centre-ville payant (binnenstad);associée;Kleine Hoefijzerstraat;1;
+Beursplein;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Goezeputstraat;Centre-ville payant (binnenstad);associée;Goezeputstraat;3;
+Kleine Kuipersstraat;Centre-ville payant (binnenstad);associée;Kleine Kuipersstraat;2;
+Biddersstraat;Centre-ville payant (binnenstad);associée;Biddersstraat;2;
+Gotje;Centre-ville payant (binnenstad);associée;Gotje;3;
+Kleine Nieuwstraat;Centre-ville payant (binnenstad);associée;Kleine Nieuwstraat;1;
+Biezenstraat;Centre-ville payant (binnenstad);associée;Biezenstraat;1;
+Gouden-Handrei;Centre-ville payant (binnenstad);associée;Gouden-Handrei;1;
+Kleine Sint-Amandsstraat;Centre-ville payant (binnenstad);associée;Kleine Sint-Amandsstraat;1;
+Bilkske;Centre-ville payant (binnenstad);associée;Bilkske;4;
+Gouden-Handstraat;Centre-ville payant (binnenstad);associée;Gouden-Handstraat;3;
+Kleine Sint-Jansstraat;Centre-ville payant (binnenstad);associée;Kleine Sint-Jansstraat;1;
+Biskajerplein;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Biskajersplein » — à vérifier
+Goudsmedenstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Klokstraat;Centre-ville payant (binnenstad);associée;Klokstraat;2;
+Blekersstraat;Centre-ville payant (binnenstad);associée;Blekersstraat;1;
+Grauwwerkersstraat;Centre-ville payant (binnenstad);associée;Grauwwerkersstraat;4;
+Komvest (seulement le côté binnenstad (ARW 16/01/2017, art. 2));Centre-ville payant (binnenstad);ambiguë;Komvest;17;tronçon ou numéros seulement : seulement le côté binnenstad (ARW 16/01/2017, art. 2)
+Blinde Ezelstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Greinschuurstraat;Centre-ville payant (binnenstad);associée;Greinschuurstraat;3;
+Konfijtstraat;Centre-ville payant (binnenstad);associée;Konfijtstraat;2;
+Blokstraat;Centre-ville payant (binnenstad);associée;Blokstraat;1;
+Groenerei;Centre-ville payant (binnenstad);associée;Groenerei;2;
+Boeveriestraat;Centre-ville payant (binnenstad);associée;Boeveriestraat;12;
+Groenestraat;Centre-ville payant (binnenstad);associée;Groenestraat;5;
+Koningin Elisabethlaan (pare);Centre-ville payant (binnenstad);associée;Koningin Elisabethlaan;9;pare
+Bollaardstraat;Centre-ville payant (binnenstad);associée;Bollaardstraat;2;
+Groeninge (huisnrs));Centre-ville payant (binnenstad);ambiguë;Groeninge;5;tronçon ou numéros seulement : huisnrs)
+Boninvest;Centre-ville payant (binnenstad);associée;Boninvest;3;
+Gruuthusestraat;Centre-ville payant (binnenstad);associée;Gruuthusestraat;1;
+Koningstraat;Centre-ville payant (binnenstad);associée;Koningstraat;3;
+Boomgaardstraat;Centre-ville payant (binnenstad);associée;Boomgaardstraat;2;
+Koolbranderstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Koolbrandersstraat » — à vérifier
+Boterhuis;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Guido Gezelleplein;Centre-ville payant (binnenstad);associée;Guido Gezelleplein;1;
+Koopmansstraat;Centre-ville payant (binnenstad);associée;Koopmansstraat;3;
+Boudewijn Ostenstraat;Centre-ville payant (binnenstad);associée;Boudewijn Ostenstraat;1;
+Guido Gezellewarande;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Kopstraat;Centre-ville payant (binnenstad);associée;Kopstraat;1;
+Boudewijn Ravestraat;Centre-ville payant (binnenstad);associée;Boudewijn Ravestraat;1;
+Gulden-Vlieslaan (seulement le côté binnenstad (ARW 16/01/2017, art. 2));Centre-ville payant (binnenstad);ambiguë;Gulden-Vlieslaan;12;tronçon ou numéros seulement : seulement le côté binnenstad (ARW 16/01/2017, art. 2)
+Korte Blekersstraat;Centre-ville payant (binnenstad);associée;Korte Blekersstraat;1;
+Braambergstraat;Centre-ville payant (binnenstad);associée;Braambergstraat;3;
+Haanstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Korte Lane;Centre-ville payant (binnenstad);associée;Korte Lane;1;
+Brandstraat;Centre-ville payant (binnenstad);associée;Brandstraat;1;
+Haarakkerstraat;Centre-ville payant (binnenstad);associée;Haarakkerstraat;2;
+Korte Raamstraat;Centre-ville payant (binnenstad);associée;Korte Raamstraat;1;
+Breidelstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Hallestraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Korte Ridderstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Korte Riddersstraat » — à vérifier
+Buiten de Dampoort;Centre-ville payant (binnenstad);associée;Buiten de Dampoort;5;
+Hauwerstraat;Centre-ville payant (binnenstad);associée;Hauwerstraat;4;
+Korte Rijkepijndersstraat;Centre-ville payant (binnenstad);associée;Korte Rijkepijndersstraat;1;
+Burg;Centre-ville payant (binnenstad);associée;Burg;1;
+Heilige-Geeststraat;Centre-ville payant (binnenstad);associée;Heilige-Geeststraat;3;
+Korte Ropeerdstraat;Centre-ville payant (binnenstad);associée;Korte Ropeerdstraat;1;
+Burgstraat;Centre-ville payant (binnenstad);associée;Burgstraat;1;
+Helmstraat;Centre-ville payant (binnenstad);associée;Helmstraat;1;
+Korte Sint-Annastraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Calvariebergstraat;Centre-ville payant (binnenstad);associée;Calvariebergstraat;3;
+Hemelrijk;Centre-ville payant (binnenstad);associée;Hemelrijk;1;
+Korte Speelmansstraat;Centre-ville payant (binnenstad);associée;Korte Speelmansstraat;1;
+Carmersstraat;Centre-ville payant (binnenstad);associée;Carmersstraat;6;
+Hendrik Brugmansstraat;Centre-ville payant (binnenstad);associée;Hendrik Brugmansstraat;5;
+Korte Vulderstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Korte Vuldersstraat » — à vérifier
+Chantrellstraat;Centre-ville payant (binnenstad);associée;Chantrellstraat;5;
+Hendrik Consiencelaan;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Hendrik Consciencelaan » — à vérifier
+Korte Zilverstraat;Centre-ville payant (binnenstad);associée;Korte Zilverstraat;1;
+Colettijnenhof;Centre-ville payant (binnenstad);associée;Colettijnenhof;1;
+Hertsbergestraat;Centre-ville payant (binnenstad);associée;Hertsbergestraat;1;
+Kortewinkel;Centre-ville payant (binnenstad);associée;Kortewinkel;3;
+Colettijnenstraat;Centre-ville payant (binnenstad);associée;Colettijnenstraat;2;
+Hoedenmakersstraat;Centre-ville payant (binnenstad);associée;Hoedenmakersstraat;3;
+Koudemarkt;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Collaert Mansionstraat;Centre-ville payant (binnenstad);associée;Collaert Mansionstraat;1;
+Hoefijzerlaan;Centre-ville payant (binnenstad);associée;Hoefijzerlaan;12;
+Kraanplein;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Cordoeanierstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Cordoeaniersstraat » — à vérifier
+Hoogste van Brugge;Centre-ville payant (binnenstad);associée;Hoogste van Brugge;2;
+Kraanrei;Centre-ville payant (binnenstad);associée;Kraanrei;1;
+Cornelis de Moorstraat;Centre-ville payant (binnenstad);associée;Cornelis De Moorstraat;3;
+Hoogstraat;Centre-ville payant (binnenstad);associée;Hoogstraat;5;
+Kreupelenstraat;Centre-ville payant (binnenstad);associée;Kreupelenstraat;1;
+Coupure;Centre-ville payant (binnenstad);associée;Coupure;4;
+Hoogstuk;Centre-ville payant (binnenstad);associée;Hoogstuk;1;
+Krom Genthof;Centre-ville payant (binnenstad);associée;Krom Genthof;2;
+De Garre;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Hooistraat;Centre-ville payant (binnenstad);associée;Hooistraat;4;
+Kruiersstraat;Centre-ville payant (binnenstad);associée;Kruiersstraat;2;
+Diamantslijpersstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Hoornstraat;Centre-ville payant (binnenstad);associée;Hoornstraat;1;
+Kruisvest;Centre-ville payant (binnenstad);associée;Kruisvest;5;
+Dijver;Centre-ville payant (binnenstad);associée;Dijver;3;
+Hugo Losschaertstraat;Centre-ville payant (binnenstad);associée;Hugo Losschaertstraat;2;
+Kruitenbergstraat;Centre-ville payant (binnenstad);associée;Kruitenbergstraat;1;
+Driekroezenstraat;Centre-ville payant (binnenstad);associée;Driekroezenstraat;1;
+Hugo Verrieststraat;Centre-ville payant (binnenstad);associée;Hugo Verrieststraat;1;
+Kuipersstraat;Centre-ville payant (binnenstad);associée;Kuipersstraat;4;
+Driezwanenstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Huidenvettersplein;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Kwekersstraat;Centre-ville payant (binnenstad);associée;Kwekersstraat;2;
+Duinenabdijstraat;Centre-ville payant (binnenstad);associée;Duinenabdijstraat;1;
+Ieperstraat;Centre-ville payant (binnenstad);associée;Ieperstraat;1;
+Lane;Centre-ville payant (binnenstad);associée;Lane;1;
+Dweersstraat;Centre-ville payant (binnenstad);associée;Dweersstraat;1;
+Jakobinessenstraat;Centre-ville payant (binnenstad);associée;Jakobinessenstraat;2;
+Lange Raamstraat;Centre-ville payant (binnenstad);associée;Lange Raamstraat;3;
+Eekhoutpoort;Centre-ville payant (binnenstad);associée;Eekhoutpoort;3;
+James Wealestraat;Centre-ville payant (binnenstad);associée;James Wealestraat;7;
+Langerei;Centre-ville payant (binnenstad);associée;Langerei;7;
+Eekhoutstraat;Centre-ville payant (binnenstad);associée;Eekhoutstraat;1;
+Jan Boninstraat;Centre-ville payant (binnenstad);associée;Jan Boninstraat;1;
+Langestraat;Centre-ville payant (binnenstad);associée;Langestraat;18;
+Eiermarkt;Centre-ville payant (binnenstad);associée;Eiermarkt;3;
+Jan Miraelstraat;Centre-ville payant (binnenstad);associée;Jan Miraelstraat;2;
+Leemputstraat;Centre-ville payant (binnenstad);associée;Leemputstraat;2;
+Eiland;Centre-ville payant (binnenstad);associée;Eiland;2;
+Jan Van Eyckplein;Centre-ville payant (binnenstad);associée;Jan van Eyckplein;4;
+Leestenburg;Centre-ville payant (binnenstad);associée;Leestenburg;1;
+Elf-Julistraat;Centre-ville payant (binnenstad);associée;Elf-Julistraat;1;
+Jeruzalemstraat;Centre-ville payant (binnenstad);associée;Jeruzalemstraat;2;
+Leeuwstraat;Centre-ville payant (binnenstad);associée;Leeuwstraat;3;
+Elisabeth Zorghestraat;Centre-ville payant (binnenstad);associée;Elisabeth Zorghestraat;1;
+Joost de Damhouderstraat;Centre-ville payant (binnenstad);associée;Joost de Damhouderstraat;1;
+Leffingestraat;Centre-ville payant (binnenstad);associée;Leffingestraat;1;
+Engelse straat;Centre-ville payant (binnenstad);associée;Engelsestraat;1;
+Joris Dumeryplein;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Lendestraat;Centre-ville payant (binnenstad);associée;Lendestraat;1;
+Engelstraat;Centre-ville payant (binnenstad);associée;Engelstraat;1;
+Joseph Bogaertstraat;Centre-ville payant (binnenstad);associée;Joseph Bogaertstraat;4;
+Loppemstraat;Centre-ville payant (binnenstad);associée;Loppemstraat;2;
+Maagdendal;Centre-ville payant (binnenstad);associée;Maagdendal;1;
+Rijkepijndersstraat;Centre-ville payant (binnenstad);associée;Rijkepijndersstraat;2;
+Steenhouwersdijk;Centre-ville payant (binnenstad);associée;Steenhouwersdijk;1;
+Maagdenstraat;Centre-ville payant (binnenstad);associée;Maagdenstraat;5;
+Robijnstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Steenstraat;Centre-ville payant (binnenstad);associée;Steenstraat;3;
+Mallebergplaats;Centre-ville payant (binnenstad);associée;Mallebergplaats;1;
+Rode-Haanstraat;Centre-ville payant (binnenstad);associée;Rode-Haanstraat;1;
+Sterstraat;Centre-ville payant (binnenstad);associée;Sterstraat;1;
+Mariastraat;Centre-ville payant (binnenstad);associée;Mariastraat;9;
+Rodenonnenstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Stijn Streuvelsstraat;Centre-ville payant (binnenstad);associée;Stijn Streuvelsstraat;1;
+Marie Popelinplantsoen;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Rodestraat;Centre-ville payant (binnenstad);associée;Rodestraat;2;
+Stoelstraat;Centre-ville payant (binnenstad);associée;Stoelstraat;1;
+Markt;Centre-ville payant (binnenstad);associée;Markt;13;
+Rolweg;Centre-ville payant (binnenstad);associée;Rolweg;6;
+Stokersstraat;Centre-ville payant (binnenstad);associée;Stokersstraat;1;
+Meestraat;Centre-ville payant (binnenstad);associée;Meestraat;5;
+Roompotstraat;Centre-ville payant (binnenstad);associée;Roompotstraat;1;
+Stoofstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Middelburgstraat;Centre-ville payant (binnenstad);associée;Middelburgstraat;1;
+Ropeerdstraat;Centre-ville payant (binnenstad);associée;Ropeerdstraat;1;
+Strostraat;Centre-ville payant (binnenstad);associée;Strostraat;2;
+Minderbroedersstraat;Centre-ville payant (binnenstad);associée;Minderbroedersstraat;1;
+Rozemarijnstraat;Centre-ville payant (binnenstad);associée;Rozemarijnstraat;1;
+Sulferbergstraat;Centre-ville payant (binnenstad);associée;Sulferbergstraat;2;
+Minnewater;Centre-ville payant (binnenstad);associée;Minnewater;1;
+Rozendal;Centre-ville payant (binnenstad);associée;Rozendal;1;
+Theserianenstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Theresianenstraat » — à vérifier
+Moerkerkestraat;Centre-ville payant (binnenstad);associée;Moerkerkestraat;2;
+Rozenhoedkaai;Centre-ville payant (binnenstad);associée;Rozenhoedkaai;3;
+Timmermansstraat;Centre-ville payant (binnenstad);associée;Timmermansstraat;2;
+Moerstraat;Centre-ville payant (binnenstad);associée;Moerstraat;5;
+Sarepta;Centre-ville payant (binnenstad);associée;Sarepta;1;
+Torenbrug;Centre-ville payant (binnenstad);associée;Torenbrug;2;
+Molenmeers;Centre-ville payant (binnenstad);associée;Molenmeers;3;
+Sasplein;Centre-ville payant (binnenstad);associée;Sasplein;6;
+Twijnstraat;Centre-ville payant (binnenstad);associée;Twijnstraat;1;
+Mortierstraat;Centre-ville payant (binnenstad);associée;Mortierstraat;1;
+Schaarstraat;Centre-ville payant (binnenstad);associée;Schaarstraat;3;
+Van Voldenstraat;Centre-ville payant (binnenstad);associée;Van Voldenstraat;1;
+Muntplein;Centre-ville payant (binnenstad);associée;Muntplein;2;
+Schottinnenstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Venkelstraat;Centre-ville payant (binnenstad);associée;Venkelstraat;3;
+Muntpoort;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Schouwvegersstraat;Centre-ville payant (binnenstad);associée;Schouwvegersstraat;2;
+Verbrand Nieuwland;Centre-ville payant (binnenstad);associée;Verbrand Nieuwland;3;
+Naaldenstraat;Centre-ville payant (binnenstad);associée;Naaldenstraat;3;
+Schrijnwerkersstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Verversdijk;Centre-ville payant (binnenstad);associée;Verversdijk;4;
+Neststraat;Centre-ville payant (binnenstad);associée;Neststraat;3;
+Schrijversstraat;Centre-ville payant (binnenstad);associée;Schrijversstraat;1;
+Violierstraat;Centre-ville payant (binnenstad);associée;Violierstraat;3;
+Nieuwe Gentweg;Centre-ville payant (binnenstad);associée;Nieuwe Gentweg;7;
+Schuttersstraat;Centre-ville payant (binnenstad);associée;Schuttersstraat;2;
+Vismarkt;Centre-ville payant (binnenstad);associée;Vismarkt;2;
+Nieuwstraat;Centre-ville payant (binnenstad);associée;Nieuwstraat;2;
+Sentillenhof;Centre-ville payant (binnenstad);associée;Sentillenhof;3;
+Visspaanstraat;Centre-ville payant (binnenstad);associée;Visspaanstraat;3;
+Niklaas Desparsstraat;Centre-ville payant (binnenstad);associée;Niklaas Desparsstraat;1;
+Simon Stevinplein;Centre-ville payant (binnenstad);associée;Simon Stevinplein;3;
+Vizierstraat;Centre-ville payant (binnenstad);associée;Vizierstraat;1;
+Noord-Gistelhof;Centre-ville payant (binnenstad);associée;Noord-Gistelhof;3;
+Sint-Amandsstraat;Centre-ville payant (binnenstad);associée;Sint-Amandsstraat;1;
+Vlamingdam;Centre-ville payant (binnenstad);associée;Vlamingdam;5;
+Noordstraat;Centre-ville payant (binnenstad);associée;Noordstraat;1;
+Sint-Annakerkstraat;Centre-ville payant (binnenstad);associée;Sint-Annakerkstraat;1;
+Vlamingstraat (1-37 onpr en 2-);Centre-ville payant (binnenstad);ambiguë;Vlamingstraat;11;tronçon ou numéros seulement : 1-37 onpr en 2-
+Noordzandstraat;Centre-ville payant (binnenstad);associée;Noordzandstraat;3;
+Sint-Annaplein;Centre-ville payant (binnenstad);associée;Sint-Annaplein;3;
+76 paar);Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Oliebaan;Centre-ville payant (binnenstad);associée;Oliebaan;4;
+Sint-Annarei;Centre-ville payant (binnenstad);associée;Sint-Annarei;3;
+Vlamingstraat (overige);Centre-ville payant (binnenstad);associée;Vlamingstraat;11;overige
+Ontvangersstraat;Centre-ville payant (binnenstad);associée;Ontvangersstraat;2;
+Sint-Brunostraat;Centre-ville payant (binnenstad);associée;Sint-Brunostraat;3;
+Vrijdagmarkt;Centre-ville payant (binnenstad);associée;Vrijdagmarkt;5;
+Onze-Lieve-Vrouwekerkhof-Zuid;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Sint-Claradreef;Centre-ville payant (binnenstad);associée;Sint-Claradreef;5;
+Vuldersreitje;Centre-ville payant (binnenstad);associée;Vuldersreitje;5;
+Oosterlingenplein;Centre-ville payant (binnenstad);associée;Oosterlingenplein;3;
+Sint-Clarastraat;Centre-ville payant (binnenstad);associée;Sint-Clarastraat;9;
+Vuldersstraat;Centre-ville payant (binnenstad);associée;Vuldersstraat;2;
+Oost-Gistelhof;Centre-ville payant (binnenstad);associée;Oost-Gistelhof;3;
+Sint-Gillisdorpstraat;Centre-ville payant (binnenstad);associée;Sint-Gillisdorpstraat;1;
+Waalsestraat;Centre-ville payant (binnenstad);associée;Waalsestraat;4;
+Oostmeers;Centre-ville payant (binnenstad);associée;Oostmeers;10;
+Sint-Gilliskerkhof;Centre-ville payant (binnenstad);associée;Sint-Gilliskerkhof;1;
+Walplein;Centre-ville payant (binnenstad);associée;Walplein;5;
+Oost-Proosse;Centre-ville payant (binnenstad);associée;Oost-Proosse;1;
+Sint-Gilliskerkstraat;Centre-ville payant (binnenstad);associée;Sint-Gilliskerkstraat;1;
+Walstraat;Centre-ville payant (binnenstad);associée;Walstraat;2;
+Oranjeboomstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Sint-Gilliskoorstraat;Centre-ville payant (binnenstad);associée;Sint-Gilliskoorstraat;1;
+Oude Burg;Centre-ville payant (binnenstad);associée;Oude Burg;4;
+Sint-Jakobsplein;Centre-ville payant (binnenstad);associée;Sint-Jakobsplein;2;
+Wapenmakersstraat;Centre-ville payant (binnenstad);associée;Wapenmakersstraat;1;
+Oude Gentweg;Centre-ville payant (binnenstad);associée;Oude Gentweg;10;
+Sint-Jakobsstraat;Centre-ville payant (binnenstad);associée;Sint-Jakobsstraat;8;
+Werkhuisstraat;Centre-ville payant (binnenstad);associée;Werkhuisstraat;2;
+Oude Zak;Centre-ville payant (binnenstad);associée;Oude Zak;2;
+Sint-Jan in de Meers;Centre-ville payant (binnenstad);associée;Sint-Jan in de Meers;1;
+West-Gistelhof;Centre-ville payant (binnenstad);associée;West-Gistelhof;1;
+Oude Zomerstraat;Centre-ville payant (binnenstad);associée;Oude Zomerstraat;1;
+Sint-Jansplein;Centre-ville payant (binnenstad);associée;Sint-Jansplein;3;
+Westmeers;Centre-ville payant (binnenstad);associée;Westmeers;7;
+Paalstraat;Centre-ville payant (binnenstad);associée;Paalstraat;1;
+Sint-Jansstraat;Centre-ville payant (binnenstad);associée;Sint-Jansstraat;2;
+Wevershof;Centre-ville payant (binnenstad);associée;Wevershof;7;
+Palmstraat;Centre-ville payant (binnenstad);associée;Palmstraat;1;
+Sint-Jorisstraat;Centre-ville payant (binnenstad);associée;Sint-Jorisstraat;5;
+Wijngaardplein;Centre-ville payant (binnenstad);associée;Wijngaardplein;6;
+Pandreitje;Centre-ville payant (binnenstad);associée;Pandreitje;2;
+Sint-Maartensbilk;Centre-ville payant (binnenstad);associée;Sint-Maartensbilk;2;
+Wijngaardstraat;Centre-ville payant (binnenstad);associée;Wijngaardstraat;2;
+Papegaaistraat;Centre-ville payant (binnenstad);associée;Papegaaistraat;2;
+Sint-Maartensplein;Centre-ville payant (binnenstad);associée;Sint-Maartensplein;1;
+Wijnzakstraat;Centre-ville payant (binnenstad);associée;Wijnzakstraat;1;
+Park;Centre-ville payant (binnenstad);associée;Park;1;
+Sint-Niklaasstraat;Centre-ville payant (binnenstad);associée;Sint-Niklaasstraat;2;
+Willem de Dekenstraat;Centre-ville payant (binnenstad);associée;Willem de Dekenstraat;8;
+Pater Damiaanstraat;Centre-ville payant (binnenstad);associée;Pater Damiaanstraat;1;
+Sint-Obrechtstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Sint-Obrechtsstraat » — à vérifier
+Willemijnendreef;Centre-ville payant (binnenstad);associée;Willemijnendreef;3;
+Peerdenstraat;Centre-ville payant (binnenstad);associée;Peerdenstraat;5;
+Sint-Salvatorskerkhof;Centre-ville payant (binnenstad);associée;Sint-Salvatorskerkhof;4;
+Willemstraat;Centre-ville payant (binnenstad);associée;Willemstraat;1;
+Peperstraat;Centre-ville payant (binnenstad);associée;Peperstraat;4;
+Sint-Salvatorskoorstraat;Centre-ville payant (binnenstad);associée;Sint-Salvatorskoorstraat;1;
+Witteleertouwersstraat;Centre-ville payant (binnenstad);associée;Witteleertouwersstraat;3;
+Peterseliestraat;Centre-ville payant (binnenstad);associée;Peterseliestraat;7;
+Sint-Walburgastraat;Centre-ville payant (binnenstad);associée;Sint-Walburgastraat;2;
+Woensdagmarkt;Centre-ville payant (binnenstad);associée;Woensdagmarkt;1;
+Philipstockstraa;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Philipstockstraat » — à vérifier
+Sledestraat;Centre-ville payant (binnenstad);associée;Sledestraat;1;
+Wollestraat;Centre-ville payant (binnenstad);associée;Wollestraat;5;
+Pieter Pourbusstraat;Centre-ville payant (binnenstad);associée;Pieter Pourbusstraat;1;
+Smedenstraat;Centre-ville payant (binnenstad);associée;Smedenstraat;7;
+Wulfhagestraat;Centre-ville payant (binnenstad);associée;Wulfhagestraat;5;
+Pijperstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Pijpersstraat » — à vérifier
+Snaggaardstraat;Centre-ville payant (binnenstad);associée;Snaggaardstraat;7;
+Wulpenstraat;Centre-ville payant (binnenstad);associée;Wulpenstraat;6;
+Poitevinstraat;Centre-ville payant (binnenstad);associée;Poitevinstraat;3;
+Spaanse Loskaai;Centre-ville payant (binnenstad);associée;Spaanse Loskaai;1;
+Zakske;Centre-ville payant (binnenstad);associée;Zakske;2;
+Pottenmakersstraat;Centre-ville payant (binnenstad);associée;Pottenmakersstraat;3;
+Spanjaardstraat;Centre-ville payant (binnenstad);associée;Spanjaardstraat;6;
+Zevensterrenstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Zevensterrestraat » — à vérifier
+Potterierei;Centre-ville payant (binnenstad);associée;Potterierei;16;
+Speelmansrei;Centre-ville payant (binnenstad);associée;Speelmansrei;3;
+Zilverpand;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Predikherenrei;Centre-ville payant (binnenstad);associée;Predikherenrei;8;
+Speelmansstraat;Centre-ville payant (binnenstad);associée;Speelmansstraat;2;
+Zilversteeg;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Predikherenstraat;Centre-ville payant (binnenstad);associée;Predikherenstraat;5;
+Spiegelrei;Centre-ville payant (binnenstad);associée;Spiegelrei;3;
+Zilverstraat;Centre-ville payant (binnenstad);associée;Zilverstraat;4;
+Prinsenhof;Centre-ville payant (binnenstad);associée;Prinsenhof;3;
+Spikkelboorstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Zonnekemeers;Centre-ville payant (binnenstad);associée;Zonnekemeers;6;
+Prof. Dr. J. Sebrechtsstraat;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Spinolarei;Centre-ville payant (binnenstad);associée;Spinolarei;2;
+Zuidzandstraat;Centre-ville payant (binnenstad);associée;Zuidzandstraat;5;
+Raamstraat;Centre-ville payant (binnenstad);associée;Raamstraat;5;
+Stalijzerstraat;Centre-ville payant (binnenstad);associée;Stalijzerstraat;3;
+Zwarteleertouwersstraat;Centre-ville payant (binnenstad);associée;Zwarteleertouwersstraat;5;
+Ridderstraat;Centre-ville payant (binnenstad);ambiguë;;0;nom proche dans OSM : « Riddersstraat » — à vérifier
+Stationsplein;Centre-ville payant (binnenstad);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
+Zwijnstraat;Centre-ville payant (binnenstad);associée;Zwijnstraat;2;
