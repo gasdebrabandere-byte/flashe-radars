@@ -1,6 +1,6 @@
 # Wavre — Règlement complémentaire de circulation routière (stationnement payant) et règlement-redevance — Conseil communal du 16 décembre 2025
 # Source : https://www.wavre.be/sites/wavre/files/media/file/Proces%20verbal%20anonymise%2016%20decembre%202025%2019%2000.pdf (règlement du 2025-12-16)
-# Généré le 2026-12-21 : 39 associées, 6 ambiguës, 4 introuvables
+# Généré le 2026-12-27 : 39 associées, 6 ambiguës, 4 introuvables
 rue_reglement;regime;statut;rue_osm;troncons_osm;remarque
 Place Cardinal Mercier;Zone payante (2 h max);associée;Place Cardinal Mercier;2;
 Rue de Nivelles (tronçon compris entre la place de l'Hôtel de Ville et la rue des Carabiniers);Zone payante (2 h max);ambiguë;Rue de Nivelles;5;tronçon ou numéros seulement : tronçon compris entre la place de l'Hôtel de Ville et la rue des Carabiniers

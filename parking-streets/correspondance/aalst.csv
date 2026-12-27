@@ -1,6 +1,6 @@
 # Alost — Retributie op het parkeren 2026-2031 (gemeenteraad 16 december 2025, 2025_GR_00491), art. 2.4 en 2.5
 # Source : https://parkeren.be/uploads/files/Steden-Gemeenten/Aalst/20251216_GR-Besluit-Retributie-op-het-parkeren.pdf (règlement du 2025-12-16)
-# Généré le 2026-12-21 : 81 associées, 13 ambiguës, 1 introuvables
+# Généré le 2026-12-27 : 81 associées, 13 ambiguës, 1 introuvables
 rue_reglement;regime;statut;rue_osm;troncons_osm;remarque
 Albert Liénartstraat;Zone rouge (2 h max);associée;Albert Liénartstraat;1;
 Alfred Nichelstraat;Zone rouge (2 h max);ambiguë;;0;nom proche dans OSM : « Alfred Nichelsstraat » — à vérifier
@@ -44,7 +44,7 @@ Hoveniersstraat;Zone brune (3 h max);associée;Hoveniersstraat;4;
 Varkensmarkt;Zone brune (3 h max);associée;Varkensmarkt;2;
 Moorselbaan;Zone brune (3 h max);associée;Moorselbaan;28;
 Onze Lieve Vrouwplein;Zone brune (3 h max);associée;Onze Lieve Vrouwplein;12;
-Appelstraat;Zone brune (3 h max);associée;Appelstraat;2;
+Appelstraat;Zone brune (3 h max);associée;Appelstraat;3;
 Bleekveld (gedeeltelijk);Zone brune (3 h max);ambiguë;Bleekveld;2;tronçon ou numéros seulement : gedeeltelijk
 Bergemeersenstraat;Zone brune (3 h max);associée;Bergemeersenstraat;3;
 Laborstraat;Zone brune (3 h max);associée;Laborstraat;1;

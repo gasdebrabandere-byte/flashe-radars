@@ -1,6 +1,6 @@
 # Charleroi — Plan de stationnement — liste des rues par zone (annexes du règlement complémentaire) et règlement-redevance 2025-2031 (Conseil communal du 23 juin 2025)
 # Source : https://parkingmalin.be/pdf/toutes-les-rues.pdf (règlement du 2025-06-23)
-# Généré le 2026-12-21 : 171 associées, 85 ambiguës, 18 introuvables
+# Généré le 2026-12-27 : 171 associées, 85 ambiguës, 18 introuvables
 rue_reglement;regime;statut;rue_osm;troncons_osm;remarque
 Avenue des Alliés;Zone rouge (2 h max);associée;Avenue des Alliés;7;
 Avenue Jules Henin;Zone rouge (2 h max);associée;Avenue Jules Henin;4;
@@ -60,7 +60,7 @@ Rue du Palais;Zone rouge (2 h max);associée;Rue du Palais;2;
 Rue du Pont de Sambre;Zone rouge (2 h max);introuvable;;0;aucune rue de ce nom dans OSM pour la commune
 Rue du Pont Neuf;Zone rouge (2 h max);ambiguë;Rue du Pont Neuf;5;2 rues de ce nom à des endroits différents de la commune
 Rue Emile Tumelaire (entre les Rues Charnoy, Vauban et le Boulevard De Fonta2-15);Zone rouge (2 h max);ambiguë;Rue Émile Tumelaire;8;tronçon ou numéros seulement : entre les Rues Charnoy, Vauban et le Boulevard De Fonta2-15
-Rue Ferrer;Zone rouge (2 h max);ambiguë;Rue du Résolu;17;8 rues de ce nom à des endroits différents de la commune
+Rue Ferrer;Zone rouge (2 h max);ambiguë;Rue du Résolu;18;8 rues de ce nom à des endroits différents de la commune
 Rue Gustave Nalinne;Zone rouge (2 h max);associée;Rue Gustave Nalinne;1;
 Rue Jean Monnet;Zone rouge (2 h max);associée;Rue Jean Monnet;3;
 Rue Montal;Zone rouge (2 h max);associée;Rue Montal;1;
