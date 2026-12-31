@@ -1,16 +1,16 @@
 {
-  "list" : "2026/251",
+  "list" : "2026/252",
   "prices" : {
-    "b7" : 2.093,
-    "e10" : 1.808,
-    "e98" : 1.888
+    "b7" : 2.027,
+    "e10" : 1.804,
+    "e98" : 1.884
   },
   "pricesExclVAT" : {
-    "b7" : 1.7298,
-    "e10" : 1.4942,
-    "e98" : 1.5603
+    "b7" : 1.6752,
+    "e10" : 1.4909,
+    "e98" : 1.557
   },
   "source" : "https://economie.fgov.be/sites/default/files/Files/Energy/prices/Tarifs-officiels-produits-petroliers.pdf",
   "unit" : "EUR/L, prix maximum officiel",
-  "validFrom" : "2026-12-31"
+  "validFrom" : "2027-01-01"
 }
